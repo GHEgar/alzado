@@ -11,6 +11,8 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y 
   `minZoom` y `maxZoom`.
 - Demo: el mapa de la cortina sigue el terreno y la exageración del puente; los deslizadores tienen
   nombre accesible.
+- `release.yml`: un tag `vX.Y.Z` corre las pruebas, crea el release con su sección del CHANGELOG y
+  publica en npm con procedencia y en GitHub Packages.
 
 ### Cambiado
 
